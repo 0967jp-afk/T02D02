@@ -9,5 +9,10 @@ Here is an overview of Vim's history:
   1996 May 29 - Vim 4.0:  Graphical User Interface (largely by Robert Webb).
   1998 Feb 19 - Vim 5.0:  Syntax coloring/highlighting.
   2001 Sep 26 - Vim 6.0:  folding, plugins, vertical split
-20
-
+  2006 May 12 - Vim 7.0: Spell checking, undo branches, tabs
+  2008 Aug 9  - Vim 7.2: Floating point support, improved scripting
+  2010 Aug 15 - Vim 7.3: Lua support, persistent undo, blowfish encryption
+  2013 Aug 10 - Vim 7.4: New regexp engine, faster scripting
+  2016 Sep 12 - Vim 8.0: Asynchronous I/O, jobs, packages, lambda expressions
+  2018 May 18 - Vim 8.1: Terminal window support, popup windows
+  2022 Jun 28 - Vim 9.0: New Vim script language, faster execution
