@@ -23,11 +23,6 @@ if [ ! -w "$file" ]; then
     exit 1
 fi
 
-# Проверяем существование папки SRC и файла files.log
-if [ ! -d "SRC" ]; then
-    echo "Ошибка: Папка SRC не существует!"
-    exit 1
-fi
 
 if [ ! -w "SRC/files.log" ]; then
     echo "Ошибка: Нет прав для записи в файл SRC/files.log!"
@@ -44,7 +39,7 @@ if [ $? -ne 0 ]; then
 fi
 
 # Получаем данные для лога
-
+size=$(stat -f%z "$file" 2>/dev/null)
 if [ $? -ne 0 ]; then
     echo "Ошибка: Не удалось получить размер файла $file"
     exit 1
@@ -59,10 +54,10 @@ fi
 date=$(date +"%Y-%m-%d %H:%M")
 
 # Записываем в лог в нужном формате
-echo "$file - $size - $date - $hash - sha256" >> SRC/files.log
+echo "$file - $size - $date - $hash - sha256" >> "files.log"
 
 if [ $? -ne 0 ]; then
-    echo "Ошибка: Не удалось записать в лог-файл SRC/files.log"
+    echo "Ошибка: Не удалось записать в лог-файл files.log"
     exit 1
 fi
 
